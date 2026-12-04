@@ -20,6 +20,8 @@ function handleCSVResult(csvString) {
   // FORMATTING VARIABLES
   // The div class to prepend to the totality of the information
   var eventPrefix = '<div class="timeline__event timeline__event--type3">';
+  var agePrefix0 = '<div class="timeline__event timeline__center">';
+  var agePrefix1 = '<div class="timeline__event__icon__label">';
   // The div class to prepend to the icon
   var iconPrefix = '<div class="timeline__event__icon ">';
   // The div class to prepend to the timestamp
@@ -73,10 +75,13 @@ function handleCSVResult(csvString) {
     var citation = cells[9];
     var citationLink = cells[10];
 
-    
-    // Add extracted CSV data to string
-    htmlStr += eventPrefix + iconPrefix + icon + genSuffix + stampPrefix + startText + genSuffix + boxPrefix + titlePrefix + title + genSuffix + subtitlePrefix + demographic + delim + durationText + genSuffix + contentPrefix + content + pSuffix + genSuffix + citationPrefix + citationLinkPrefix + citationLink + citationLinkPrefixSuffix + citation + lSuffix + genSuffix + genSuffix + genSuffix;
-    //htmlStr = 'TEST';
+
+    if (category == "Category") {
+      htmlStr += agePrefix0 + agePrefix1 + title + genSuffix + genSuffix;
+    } else {
+      // Add extracted CSV data to string
+      htmlStr += eventPrefix + iconPrefix + icon + genSuffix + stampPrefix + startText + genSuffix + boxPrefix + titlePrefix + title + genSuffix + subtitlePrefix + demographic + delim + durationText + genSuffix + contentPrefix + content + pSuffix + genSuffix + citationPrefix + citationLinkPrefix + citationLink + citationLinkPrefixSuffix + citation + lSuffix + genSuffix + genSuffix + genSuffix;
+    }
   }
   
   // Set the string generated from CSV as HTML of the dedicated div

@@ -3,7 +3,7 @@
 }
 
 html {
-  font-size: 14px;
+  font-size: 16px;
 }
 
 body {
@@ -12,11 +12,29 @@ body {
   color: #525f7f;
 }
 
-h2 {
-  margin: 5%;
-  text-align: center;
+.site__header {
   font-size: 2rem;
-  font-weight: 100;
+  align-items: center;
+  justify-content: center;
+  align-self: center;
+}
+
+.nav__header {
+  font-size: 1rem;
+  align-items: center;
+  justify-content: center;
+  align-self: center;
+}
+
+ul {  
+  list-style-position: inside;
+  list-style-type: square;
+}
+
+li {
+  display: inline-block;
+  position: relative;
+  z-index: 1;
 }
 
 a {
@@ -42,6 +60,10 @@ a:hover {
   border-radius: 6px;
   align-self: center;
   width: 50vw;
+}
+.timeline__center {
+  position: relative;
+  width: 0vw;
 }
 .timeline__event:nth-child(2n+1) {
   flex-direction: row-reverse;
@@ -126,7 +148,6 @@ a:hover {
   align-items: center;
   justify-content: center;
   color: #9251ac;
-  padding: 20px;
   align-self: center;
   margin: 0 20px;
   background: #f6a4ec;
@@ -136,6 +157,23 @@ a:hover {
   padding: 40px;
   height: 40px;
   position: relative;
+}
+.timeline__event__icon__label {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #9251ac;
+  align-self: center;
+  margin: 0 0px;
+  background: #f6a4ec;
+  border-radius: 6px;
+  width: 160px;
+  box-shadow: 0 30px 60px -12px rgba(50, 50, 93, 0.25), 0 18px 36px -18px rgba(0, 0, 0, 0.3), 0 -12px 36px -8px rgba(0, 0, 0, 0.025);
+  padding: 40px;
+  height: 40px;
+  position: relative;
+  left: 50%;
+  font-size: 1.1rem;
 }
 .timeline__event__icon i {
   font-size: 32px;
